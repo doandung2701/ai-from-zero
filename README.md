@@ -4,7 +4,7 @@ Learning AI engineering from zero, one day at a time. 84 days, one lesson, one e
 
 ![Progress](https://img.shields.io/badge/progress-Day%200%2F84-22D3EE)
 
-- **YouTube:** [@aifromzero](https://www.youtube.com/@aifromzero) (daily Shorts `Day N/84`, weekly recap every Sunday)
+- **YouTube:** [@aifromzero](https://www.youtube.com/@aifromzerovn) (daily Shorts `Day N/84`, weekly recap every Sunday)
 - **Learning log:** [LEARNING_LOG.md](LEARNING_LOG.md)
 
 ## What this repo is
